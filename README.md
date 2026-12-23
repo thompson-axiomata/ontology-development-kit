@@ -1,3 +1,21 @@
+## Ontology Development Kit · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#odk-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/odk/) · [Publisher resource](https://github.com/INCATools/ontology-development-kit)
+
+ODK supports ontology builds, checks and releases. Read a project configuration to learn how maintainers assemble an ontology.
+
+```mermaid
+flowchart LR
+    A["Source ontology"] -->|"processed by"| B["Build pipeline"]
+    B -->|"produces"| C["Release artifact"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [INCATools/ontology-development-kit](https://github.com/INCATools/ontology-development-kit) at [`749e1f010a`](https://github.com/INCATools/ontology-development-kit/commit/749e1f010a4a471734536589e503337a2ab995b9). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 [![Build the ODK images and run the tests](https://github.com/INCATools/ontology-development-kit/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/INCATools/ontology-development-kit/actions/workflows/build-and-test.yml)
 [![DOI](https://zenodo.org/badge/48047921.svg)](https://zenodo.org/badge/latestdoi/48047921)
 [![DOI](https://img.shields.io/docker/pulls/obolibrary/odkfull.svg)](https://hub.docker.com/r/obolibrary/odkfull)
