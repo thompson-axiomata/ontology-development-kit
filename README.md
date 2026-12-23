@@ -1,6 +1,8 @@
 ## Ontology Development Kit · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#odk-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/odk/) · [Publisher resource](https://github.com/INCATools/ontology-development-kit)
+[Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#odk-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/odk/) · [Publisher resource](https://github.com/INCATools/ontology-development-kit)
+
+Ontology Development Kit is build software. There is no single domain ontology to convert.
 
 ODK supports ontology builds, checks and releases. Read a project configuration to learn how maintainers assemble an ontology.
 
