@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [INCATools/ontology-development-kit](https://github.com/INCATools/ontology-development-kit) at [`9e2a123707`](https://github.com/INCATools/ontology-development-kit/commit/9e2a123707dbd4ca921acd70630412d03e0723b1). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [INCATools/ontology-development-kit](https://github.com/INCATools/ontology-development-kit) at [`9e2a123707`](https://github.com/INCATools/ontology-development-kit/commit/9e2a123707dbd4ca921acd70630412d03e0723b1). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
