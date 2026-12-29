@@ -4,6 +4,16 @@
 
 Ontology Development Kit is build software. There is no single domain ontology to convert.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/ontology-development-kit/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology-development-kit/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Ontology Development Kit, teaching example"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/ontology-development-kit/) |
+| **Persistent IRI** | <https://github.com/INCATools/ontology-development-kit> (project repository; ODK is build software and has no ontology IRI) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/odk> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/odk/> |
+| **License** | [BSD-3-Clause (repository)](https://github.com/INCATools/ontology-development-kit) |
+
 ODK supports ontology builds, checks and releases. Read a project configuration to learn how maintainers assemble an ontology.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [INCATools/ontology-development-kit](https://github.com/INCATools/ontology-development-kit) at [`9e2a123707`](https://github.com/INCATools/ontology-development-kit/commit/9e2a123707dbd4ca921acd70630412d03e0723b1). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology-development-kit/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=ontology-development-kit">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=ontology-development-kit">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=ontology-development-kit">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=ontology-development-kit">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=ontology-development-kit">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=ontology-development-kit">Book a call</a></p>
 
 ---
 
